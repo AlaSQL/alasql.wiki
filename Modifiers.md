@@ -41,9 +41,5 @@ Create object by key, value
     alasql('SELECT INDEX a,b FROM ?', [[{a:1,b:10},{a:2,b:20}]])
     => {1:{b:10}, 2:{b:20}}
 ```
-#### SELECT TEXT
-Create text by merging values of arry and joining with '\n'.
-```js
-    "This is a line\nand another line"
-```
+
 
