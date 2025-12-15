@@ -62,6 +62,7 @@ E071 | Basic query expressions |
 E071-01 | [UNION DISTINCT](Union) table operator | Yes
 E071-02 | [UNION ALL](Union All) table operator | Yes
 E071-03 | [EXCEPT DISTINCT](Except) table operator | Yes
+E071-04 | [INTERSECT DISTINCT](Intersect) table operator | Yes
 E071-05 | Columns combined via table operators need not have exactly the same data type | Yes
 E071-06 | Table operators in subqueries | Yes
 E081 | Basic Privileges | 
