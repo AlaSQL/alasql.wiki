@@ -9,7 +9,30 @@ A common table expression (CTE) can be thought of as a temporary result set that
 
 [Source](https://technet.microsoft.com/en-us/library/ms190766(v=sql.105).aspx)
 
-In current version of AlaSQL CTE canot be self-referencing. 
+### Recursive CTE
+
+AlaSQL supports recursive CTEs (Common Table Expressions). This allows you to reference the CTE within itself, which is useful for hierarchical data.
+
+```sql
+WITH RECURSIVE cte_name (column_names) AS (
+    -- Anchor member
+    SELECT ...
+    UNION ALL
+    -- Recursive member
+    SELECT ... FROM cte_name WHERE ...
+)
+SELECT * FROM cte_name;
+```
+
+Example of generating a sequence of numbers:
+```sql
+WITH RECURSIVE seq (n) AS (
+    SELECT 1
+    UNION ALL
+    SELECT n + 1 FROM seq WHERE n < 10
+)
+SELECT * FROM seq;
+```
 
 ```sql
  With Totals as

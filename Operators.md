@@ -4,7 +4,12 @@ Operators you can use with AlaSQL
 
 **Number**
 ```
-    +,-,*,/
+    +,-,*,/,%,^
+```
+
+**Bitwise**
+```sql
+    & (AND), | (OR), ^ (XOR), ~ (NOT), << (Left Shift), >> (Right Shift)
 ```
 
 **String**
@@ -16,6 +21,14 @@ Operators you can use with AlaSQL
 ```sql
     AND, OR, NOT
     =, !=, >, >=, <, <=
+```
+
+### Regular Expressions
+
+AlaSQL supports `REGEXP` operator (similar to MySQL). It also supports MySQL style word boundaries (`[[:<:]]`, `[[:>:]]`).
+
+```sql
+    SELECT * FROM table WHERE column REGEXP 'pattern'
 ```
 
 ### Complex operators
